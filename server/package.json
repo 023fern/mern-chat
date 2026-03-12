@@ -13,7 +13,7 @@
     "chat",
     "socket-io"
   ],
-  "author": "wanchai7",
+  "author": "fern",
   "license": "ISC",
   "dependencies": {
     "bcryptjs": "^3.0.3",
